@@ -2244,3 +2244,4 @@ scan_time,status,duration_s,universe_generated_at,universe_age_min,universe_refr
 2026-12-17T05:22:55Z,blocked,0.5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,"HTTP 403 for GET https://gamma-api.polymarket.com/events/keyset?closed=false&limit=100: <!DOCTYPE HTML PUBLIC ""-//W3C//DTD HTML 4.01 Transitional//EN"" ""http://www.w3.org/TR/html4/loose.dtd"">
 <HTML><HEAD><META HTTP-EQUIV=""Content-Type"" CONTENT=""text/html; charset=iso-8859-1"">
 <TITLE>ERROR: The reques"
+2026-12-17T05:33:03Z,network_error,0.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,"HTTP 406 for GET https://gamma-api.polymarket.com/events/keyset?closed=false&limit=100: {""error"":""gzip_required"",""hint"":""send the header Accept-Encoding: gzip. /events and /events/keyset pages with limit above 50 are served compressed only.""}"
